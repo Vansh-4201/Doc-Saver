@@ -1,0 +1,198 @@
+/* =========================
+   GLOBAL RESET & BASE
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 40px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   FORMS
+========================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="file"] {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Logout & danger buttons */
+
+#logout-btn {
+    background-color: #6c757d;
+    margin-bottom: 20px;
+}
+
+#logout-btn:hover {
+    background-color: #5a6268;
+}
+
+#delete-account-btn {
+    background-color: #dc3545;
+}
+
+#delete-account-btn:hover {
+    background-color: #b02a37;
+}
+
+/* =========================
+   MESSAGES
+========================= */
+
+p {
+    margin-top: 10px;
+}
+
+#login-message,
+#signup-message,
+#upload-message,
+#delete-account-message {
+    font-weight: bold;
+}
+
+/* =========================
+   TABLE (DOCUMENT LIST)
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* =========================
+   ACTION BUTTONS IN TABLE
+========================= */
+
+.table-btn {
+    margin-right: 5px;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+}
+
+.view-btn {
+    background-color: #28a745;
+}
+
+.view-btn:hover {
+    background-color: #1e7e34;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #b02a37;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr {
+        display: block;
+    }
+
+    th {
+        display: none;
+    }
+
+    td {
+        padding: 8px 0;
+    }
+}

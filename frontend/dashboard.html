@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+
+    <!--  CSS  -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--  JS   -->
+    <script defer src="js/config.js"></script>
+    <script defer src="js/documents.js"></script>
+</head>
+<body>
+
+    <h1>User Dashboard</h1>
+
+    <!--     LOGOUT     -->
+    <button id="logout-btn">Logout</button>
+
+
+
+
+
+    <hr>
+    <!-- UPLOAD DOCUMENT -->
+    <section>
+        <h2>Upload Document</h2>
+
+        <form id="upload-form">
+            <input type="file" id="document-file" required>
+            <button type="submit">Upload</button>
+        </form>
+
+        <p id="upload-message"></p>
+    </section>
+    <hr>
+
+    
+
+    
+    <!-- DOCUMENT LIST -->
+    <section>
+        <h2>Your Documents</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Filename</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="documents-table-body">
+                <!-- JS will populate rows here -->
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- DELETE ACCOUNT -->
+    <section>
+        <h2>Danger Zone</h2>
+        <button id="delete-account-btn">Delete My Account</button>
+        <p id="delete-account-message"></p>
+    </section>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
